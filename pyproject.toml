@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kernelbot-ml"
+version = "1.0.4"
+description = "Pure Python ML chatbot with token-based learning. Zero dependencies!"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "CraftKernel (Endyboii)"},
+]
+keywords = ["chatbot", "ml", "learning", "nlp", "token-based", "llm", "ai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/Endyboii/Kernelbotv.5"
+Repository = "https://github.com/Endyboii/Kernelbotv.5.git"
+"Bug Tracker" = "https://github.com/Endyboii/Kernelbotv.5/issues"
+Documentation = "https://github.com/Endyboii/Kernelbotv.5#readme"
+
+[tool.setuptools]
+packages = ["kernelbot_ml", "kernelbot_ml.core"]

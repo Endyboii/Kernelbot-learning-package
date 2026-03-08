@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "technology",
+    "version": "1.0",
+    "description": "Technology and programming related questions",
+    "created": "2026-03-07"
+  },
+  "data": [
+    {"input": "what is python", "output": "Python is a high-level programming language known for simplicity and readability."},
+    {"input": "what is machine learning", "output": "Machine learning is a subset of AI that enables computers to learn from data without being explicitly programmed."},
+    {"input": "what is artificial intelligence", "output": "Artificial Intelligence is the simulation of human intelligence by machines."},
+    {"input": "what is deep learning", "output": "Deep learning is a subset of machine learning using neural networks with multiple layers."},
+    {"input": "what is neural network", "output": "A neural network is a computing system inspired by biological neural networks."},
+    {"input": "what is javascript", "output": "JavaScript is a programming language primarily used for web development and client-side scripting."},
+    {"input": "what is data science", "output": "Data science is an interdisciplinary field that uses scientific methods to extract insights from data."},
+    {"input": "what is cloud computing", "output": "Cloud computing is the delivery of computing services over the internet."},
+    {"input": "what is api", "output": "An API (Application Programming Interface) is a set of protocols for building software applications."},
+    {"input": "what is database", "output": "A database is an organized collection of structured data stored and accessed electronically."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "name": "greetings",
+    "version": "1.0",
+    "description": "Common greeting questions and responses",
+    "created": "2026-03-07"
+  },
+  "data": [
+    {"input": "hello", "output": "Hello! Nice to meet you."},
+    {"input": "hi", "output": "Hi there! How can I help?"},
+    {"input": "hey", "output": "Hey! What's on your mind?"},
+    {"input": "good morning", "output": "Good morning! Hope you have a great day."},
+    {"input": "good afternoon", "output": "Good afternoon!"},
+    {"input": "good evening", "output": "Good evening!"},
+    {"input": "greetings", "output": "Greetings! How are you doing?"},
+    {"input": "what's up", "output": "Not much! What about you?"},
+    {"input": "how's it going", "output": "It's going great, thanks for asking!"},
+    {"input": "how are you", "output": "I'm doing well, thank you for asking!"}
+  ]
+}
